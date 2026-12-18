@@ -1,0 +1,15 @@
+.venv/
+__pycache__/
+*.pyc
+results/
+*.zip
+*.png
+*.webm
+.env
+.env.*
+.DS_Store
+excluded_urls.local.json
+*.private.json
+scan.json
+decisions.json
+approved_with_evidence.json
