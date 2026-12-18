@@ -1,0 +1,61 @@
+[
+  {
+    "name": "silent",
+    "fixture": "fixture.html",
+    "selector": "#silent",
+    "approved_demo": true,
+    "message_selector": "#s",
+    "polls": 8
+  },
+  {
+    "name": "live",
+    "fixture": "fixture.html",
+    "selector": "#live",
+    "approved_demo": true,
+    "message_selector": "#l",
+    "polls": 8
+  },
+  {
+    "name": "err",
+    "fixture": "fixture.html",
+    "selector": "#err",
+    "approved_demo": true,
+    "message_selector": "#e",
+    "polls": 8
+  },
+  {
+    "name": "temporary",
+    "fixture": "fixture.html",
+    "selector": "#temporary",
+    "approved_demo": true,
+    "message_selector": "#t",
+    "polls": 8
+  },
+  {
+    "name": "none",
+    "fixture": "fixture.html",
+    "selector": "#none",
+    "approved_demo": true,
+    "message_selector": "#s",
+    "polls": 8
+  },
+  {
+    "name": "Numeric sequence",
+    "fixture": "fixture.html",
+    "approved_demo": true,
+    "setup": [
+      {
+        "selector": "#two"
+      },
+      {
+        "selector": "#plus"
+      },
+      {
+        "selector": "#three"
+      }
+    ],
+    "selector": "#equals",
+    "message_selector": "#num",
+    "polls": 5
+  }
+]

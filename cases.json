@@ -1,0 +1,18 @@
+[
+  {
+    "name": "jQuery Toast demo",
+    "url": "https://kamran.fyi/toast",
+    "approved_demo": true,
+    "selector": "a:text-is(\"Run code\") >> nth=0",
+    "message_selector": ".jq-toast-single",
+    "polls": 45
+  },
+  {
+    "name": "ToasterJS demo",
+    "url": "https://www.jqueryscript.net/demo/non-blocking-notification-toaster/",
+    "approved_demo": true,
+    "selector": "button:text-is(\"Click me to toast!\") >> nth=0",
+    "message_selector": ".toaster-wrapper, .toast",
+    "polls": 45
+  }
+]
